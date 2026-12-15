@@ -1,0 +1,148 @@
+.counter {
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  margin-bottom: 24px;
+
+  &:hover {
+    border-color: var(--accent-border);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+#center {
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+  place-content: center;
+  place-items: center;
+  flex-grow: 1;
+
+  @media (max-width: 1024px) {
+    padding: 32px 20px 24px;
+    gap: 18px;
+  }
+}
+
+#spacer {
+  height: 88px;
+  border-top: 1px solid var(--border);
+  @media (max-width: 1024px) {
+    height: 48px;
+  }
+}
+
+.ticks {
+  position: relative;
+  width: 100%;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    top: -4.5px;
+    border: 5px solid transparent;
+  }
+
+  &::before {
+    left: 0;
+    border-left-color: var(--border);
+  }
+  &::after {
+    right: 0;
+    border-right-color: var(--border);
+  }
+}
+
+.btn{
+  width: 25%;
+  height: 55px;
+  border-radius: 6px;
+  border-color:rgb(178, 178, 184)
+}
+
+.btn:active{
+  background-color: rgb(178, 178, 184);
+}
+
+.btn-equal{
+  background-color: rgb(109, 109, 255);
+  margin-left: auto;
+}
+
+.btn-equal:active{
+  background-color: rgb(89, 89, 250);
+}
+
+.display{
+  width: 100%;
+  height: 55px;
+  border-radius: 6px;
+  background-color: rgb(233, 233, 253);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 10px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  color: black;
+  font-size: 30px;
+}
+
+.botoes{
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.resultado{
+  color:rgb(112, 112, 114)
+}
+
+h4{
+  color: black
+}
+
+.calculadora{
+  width: 500px;
+}
+
+.historico{
+  width: 100px;
+  text-align: center;
+  border-left: 1px solid #ccc;
+  padding-left: 50px;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.historico span{
+  white-space: pre-line;
+}
+
+@media (max-width: 768px) {
+  #center {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .calculadora {
+    width: 100%;
+    max-width: 535px;
+  }
+
+  .histórico {
+    width: 100%;
+    max-width: 535px;
+  }
+}
